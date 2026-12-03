@@ -38,24 +38,33 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 .nav-link:hover{text-decoration:underline;text-underline-offset:6px}
 .card-link{text-decoration:none;color:inherit}
 .card-link:hover .card-name{text-decoration:underline}
+.dd{position:relative;display:flex;align-items:center}
+.dd-panel{display:none;position:absolute;top:100%;left:-18px;z-index:40;min-width:260px;padding:10px;background:#FFFFFF;border:1px solid #D9DEE5;border-radius:0 0 24px 0;box-shadow:0 18px 40px rgba(13,44,82,0.14);flex-direction:column}
+.dd:hover .dd-panel,.dd:focus-within .dd-panel{display:flex}
+.dd-panel a{display:block;padding:10px 12px;border-radius:8px;color:#12172B;text-decoration:none;font-size:15px;font-weight:400;white-space:nowrap}
+.dd-panel a:hover{background:#EEF2F7;color:#0D2C52}
+.dd-panel .dd-all{font-weight:700;color:#0D2C52}
+.dd-caret{margin-left:4px;transition:transform .2s ease}
+.dd:hover .dd-caret,.dd:focus-within .dd-caret{transform:rotate(180deg)}
 </style>
 </head>
 <body>
 <div id="app"></div>
 <template id="dc-tpl">
 
-<div class="sm" style="font-family: Roboto, 'Helvetica Neue', Arial, sans-serif; color: #12172B; background: #FFFFFF; padding-bottom: 96px">
+<div class="sm" style="font-family: Roboto, 'Helvetica Neue', Arial, sans-serif; color: #12172B; background: #FFFFFF">
 
 <header style="background: #FFFFFF; border-bottom: 1px solid #D9DEE5">
-<div style="max-width: 1320px; margin: 0 auto; padding: 16px 32px; display: flex; align-items: center; gap: 40px; flex-wrap: wrap">
+<div style="max-width: 1320px; margin: 0 auto; padding: 16px 32px; display: flex; align-items: center; gap: 28px; flex-wrap: wrap">
 <a href="index.html" aria-label="SnoMaster home" style="display: flex"><img src="img/logo.png" alt="SnoMaster" style="height: 34px; width: auto; display: block"></a>
-<nav aria-label="Main" style="display: flex; gap: 32px; font-size: 16px; flex: 1 1 auto; flex-wrap: wrap">
-<a class="nav-link" href="camping-fridges.html" aria-current="page" style="color: #0D2C52; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px">Outdoor &amp; Adventure</a>
-<a class="nav-link" href="lifestyle.html" style="color: #12172B">Lifestyle &amp; Hospitality</a>
-<a class="nav-link" href="index.html#retailers" style="color: #12172B">Where to buy</a>
-<a class="nav-link" href="index.html#support" style="color: #12172B">Support</a>
+<nav aria-label="Main" style="display: flex; gap: 22px; font-size: 16px; flex: 1 1 auto; flex-wrap: wrap; align-items: center">
+<div class="dd"><a class="nav-link" href="camping-fridges.html" aria-current="page" style="color: #0D2C52; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; display: inline-flex; align-items: center">Outdoor &amp; Adventure<svg class="dd-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="dd-panel"><a href="camping-fridges.html">Camping fridges</a><a href="https://snomaster.co.za/product-category/cooler-boxes/" target="_blank" rel="noopener">Cooler boxes</a><a href="https://snomaster.co.za/unit-covers/" target="_blank" rel="noopener">Camping fridge and ice-maker covers</a><a href="https://snomaster.co.za/product-category/other/accessories/" target="_blank" rel="noopener">Accessories</a></div></div>
+<div class="dd"><a class="nav-link" href="lifestyle.html" style="color: #12172B; display: inline-flex; align-items: center">Lifestyle &amp; Hospitality<svg class="dd-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="dd-panel"><a class="dd-all" href="lifestyle.html">All Lifestyle &amp; Hospitality</a><a href="https://snomaster.co.za/product-category/beverage-coolers/" target="_blank" rel="noopener">Beverage coolers</a><a href="https://snomaster.co.za/product-category/wine-coolers/" target="_blank" rel="noopener">Wine coolers</a><a href="https://snomaster.co.za/product-category/ice-makers/counter-top-ice-makers/" target="_blank" rel="noopener">Counter-top ice makers</a><a href="https://snomaster.co.za/product-category/ice-makers/plumbed-in-ice-makers/" target="_blank" rel="noopener">Plumbed-in ice makers</a><a href="https://snomaster.co.za/product-category/ice-makers/commercial-ice-makers/" target="_blank" rel="noopener">Commercial ice makers</a><a href="https://snomaster.co.za/product-category/other/water-dispensers/" target="_blank" rel="noopener">Water dispensers</a><a href="https://snomaster.co.za/product-category/specialised-products/" target="_blank" rel="noopener">Specialised products</a></div></div>
+<div class="dd"><a class="nav-link" href="index.html#retailers" style="color: #12172B; display: inline-flex; align-items: center">Where to buy<svg class="dd-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="dd-panel"><a href="index.html#retailers">Our retail partners</a><a href="https://snomaster.co.za/retailers/" target="_blank" rel="noopener">Find a retailer</a></div></div>
+<div class="dd"><a class="nav-link" href="index.html#support" style="color: #12172B; display: inline-flex; align-items: center">Support<svg class="dd-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="dd-panel"><a href="index.html#support">Manuals and error codes</a><a href="https://snomaster.co.za/find-a-service-agent/" target="_blank" rel="noopener">Find a service agent</a><a href="https://snomaster.co.za/find-a-repair-agent/" target="_blank" rel="noopener">Find a repair agent</a><a href="https://snomaster.co.za/find-an-ice-maker-installer-agent/" target="_blank" rel="noopener">Find an ice-maker installer</a><a href="https://snomaster.co.za/warranty/" target="_blank" rel="noopener">Warranty</a><a href="https://snomaster.co.za/contact-us/" target="_blank" rel="noopener">Contact us</a></div></div>
+<div class="dd"><a class="nav-link" href="https://snomaster.co.za/about-page/" target="_blank" rel="noopener" style="color: #12172B; display: inline-flex; align-items: center">About<svg class="dd-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="dd-panel"><a href="https://snomaster.co.za/about-page/" target="_blank" rel="noopener">About us</a><a href="https://snomaster.co.za/blog/" target="_blank" rel="noopener">News</a><a href="https://snomaster.co.za/catalogue/" target="_blank" rel="noopener">2026–27 catalogues</a><a href="https://snomaster.co.za/contact-us/" target="_blank" rel="noopener">Contact us</a></div></div>
 </nav>
-<form role="search" action="https://snomaster.co.za/" method="get" target="_blank" style="display: flex; align-items: center; flex: 0 1 360px; min-width: 240px"><input type="hidden" name="post_type" value="product">
+<form role="search" action="https://snomaster.co.za/" method="get" target="_blank" style="display: flex; align-items: center; flex: 0 1 280px; min-width: 200px"><input type="hidden" name="post_type" value="product">
 <label for="q" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search products</label>
 <input id="q" type="search" name="s" placeholder="Search a product or model, e.g. SMEX-41S" style="flex: 1; min-width: 0; height: 46px; border: 1.5px solid #B2B2B2; border-right: 0; border-radius: 23px 0 0 23px; padding: 0 18px; font: inherit; font-size: 15px">
 <button type="submit" aria-label="Search" style="height: 46px; width: 52px; border: 0; border-radius: 0 23px 23px 0; background: #0D2C52; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
@@ -72,7 +81,7 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #444547; max-width: 620px">Compressor fridge/freezers that run off your vehicle, a battery or the wall. Cool down to -20°C, from 12 to 75 litres.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px">
 <a href="https://snomaster.co.za/product-category/cooler-boxes/" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500" target="_blank" rel="noopener">Cooler boxes</a>
-<a href="https://snomaster.co.za/?s=cover&amp;post_type=product" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500" target="_blank" rel="noopener">Fridge covers</a>
+<a href="https://snomaster.co.za/unit-covers/" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500" target="_blank" rel="noopener">Fridge covers</a>
 <a href="https://snomaster.co.za/product-category/other/accessories/" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500" target="_blank" rel="noopener">Accessories</a>
 </div>
 </div>
@@ -158,6 +167,38 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 </div>
 </section>
 </div>
+
+<footer style="background: #12172B; color: #D6DEEA; padding: 64px 0 32px; font-size: 15px">
+<div style="max-width: 1320px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 18px; font-weight: 700; color: #FFFFFF">Get launch news and deals</h2>
+<label for="em" style="font-size: 14px">Email address</label>
+<div style="display: flex; gap: 8px"><input id="em" type="email" style="flex: 1; min-width: 0; height: 46px; border: 0; border-radius: 10px; padding: 0 14px; font: inherit"><button type="button" style="height: 46px; padding: 0 16px; border: 0; border-radius: 10px; background: #FFFFFF; color: #0D2C52; font: inherit; font-weight: 700; cursor: pointer">Sign up</button></div>
+<p style="margin: 8px 0 0; line-height: 1.5"><strong style="color: #FFFFFF">Johannesburg</strong><br>14 Serengeti Blvd, Riverfields, Kempton Park<br><a href="tel:+27113925315" style="color: #D6DEEA; text-decoration: none">011 392 5315</a></p>
+<p style="margin: 0; line-height: 1.5"><strong style="color: #FFFFFF">Cape Town</strong><br>31 Stella Rd, Montague Gardens<br><a href="tel:+27211005695" style="color: #D6DEEA; text-decoration: none">021 100 5695</a></p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0 0 4px; font-size: 18px; font-weight: 700; color: #FFFFFF">Outdoor &amp; Adventure</h2>
+<a href="camping-fridges.html" style="color: #D6DEEA; text-decoration: none">Camping fridges</a><a href="https://snomaster.co.za/product-category/cooler-boxes/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Cooler boxes</a><a href="https://snomaster.co.za/unit-covers/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Fridge and ice-maker covers</a><a href="https://snomaster.co.za/product-category/other/accessories/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Accessories</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0 0 4px; font-size: 18px; font-weight: 700; color: #FFFFFF">Lifestyle &amp; Hospitality</h2>
+<a href="lifestyle.html" style="color: #D6DEEA; text-decoration: none">All Lifestyle &amp; Hospitality</a><a href="https://snomaster.co.za/product-category/beverage-coolers/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Beverage coolers</a><a href="https://snomaster.co.za/product-category/wine-coolers/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Wine coolers</a><a href="https://snomaster.co.za/product-category/ice-makers/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Ice makers</a><a href="https://snomaster.co.za/product-category/ice-makers/commercial-ice-makers/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Commercial ice makers</a><a href="https://snomaster.co.za/product-category/other/water-dispensers/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Water dispensers</a><a href="https://snomaster.co.za/product-category/specialised-products/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Specialised products</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0 0 4px; font-size: 18px; font-weight: 700; color: #FFFFFF">Support</h2>
+<a href="https://snomaster.co.za/find-a-service-agent/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Find a service agent</a><a href="https://snomaster.co.za/find-a-repair-agent/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Find a repair agent</a><a href="https://snomaster.co.za/find-an-ice-maker-installer-agent/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Find an ice-maker installer</a><a href="https://snomaster.co.za/warranty/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Warranty</a><a href="index.html#support" style="color: #D6DEEA; text-decoration: none">Manuals and error codes</a><a href="https://snomaster.co.za/contact-us/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Contact us</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0 0 4px; font-size: 18px; font-weight: 700; color: #FFFFFF">SnoMaster</h2>
+<a href="https://snomaster.co.za/about-page/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">About us</a><a href="https://snomaster.co.za/retailers/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Find a retailer</a><a href="https://snomaster.co.za/blog/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">News</a><a href="https://snomaster.co.za/catalogue/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">2026–27 catalogues</a><a href="https://wa.me/27113923147" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">WhatsApp 011 392 3147</a>
+</div>
+</div>
+<div style="max-width: 1320px; margin: 48px auto 0; padding: 24px 32px 0; border-top: 1px solid #2C3348; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px">
+<span>© 2026 SnoMaster</span>
+<span style="display: flex; gap: 20px; flex-wrap: wrap"><a href="https://snomaster.co.za/terms-conditions-2/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Terms &amp; Conditions</a><a href="https://snomaster.co.za/travelling-legends-competition/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Travelling Legends Competition T&amp;Cs</a><a href="https://snomaster.co.za/privacy-policy-2/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Privacy Policy</a><a href="https://www.facebook.com/SnoMasterSA" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Facebook</a><a href="https://www.instagram.com/snomaster_south_africa/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">Instagram</a><a href="https://www.youtube.com/@SnoMasterSA" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">YouTube</a><a href="https://www.tiktok.com/@snomastersa" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">TikTok</a><a href="https://www.linkedin.com/company/snomaster/" target="_blank" rel="noopener" style="color: #D6DEEA; text-decoration: none">LinkedIn</a></span>
+</div>
+</footer>
 
 <!-- Compare tray -->
 <template data-if="{{ showTray }}">
