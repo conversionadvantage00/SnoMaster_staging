@@ -17,8 +17,9 @@ Client review hub: `https://conversionadvantage00.github.io/SnoMaster_staging/re
 | --- | --- |
 | `index.html` | Desktop home |
 | `camping-fridges.html` | Desktop camping fridges (filters, compare) |
+| `lifestyle.html` | Desktop Lifestyle & Hospitality (range and price filters; `#beverage`, `#wine`, `#ice`, `#water` preselect a range) |
 | `smex-41s.html` | Desktop SMEX-41S product page |
-| `m/index.html`, `m/camping-fridges.html`, `m/smex-41s.html` | Mobile versions of the same three |
+| `m/index.html`, `m/camping-fridges.html`, `m/lifestyle.html`, `m/smex-41s.html` | Mobile versions of the same four |
 | `review.html` | Review hub linking every screen (send this to the client) |
 
 Phones (under 768px) are sent to the `m/` pages and large screens to the desktop pages automatically. `?view=desktop` or `?view=mobile` on any link pins a layout for the visit; `?view=auto` resets it.
@@ -28,7 +29,8 @@ Phones (under 768px) are sent to the `m/` pages and large screens to the desktop
 - Canonical, social tags (`og:url`, `og:image`, `twitter:image`) and JSON-LD point at the GitHub Pages staging URL so link previews work on staging: replace with the real domain (snomaster.co.za).
 - If the repository is not named `SnoMaster_staging`, replace `SnoMaster_staging` in those tags across all pages (find and replace).
 - No cookie banner, tracking or forms are included yet, so there is no `privacy.html`. Add the consent banner, Google Tag Manager and Meta Pixel IDs at build, as on JAC.
-- Placeholders: Lifestyle & Hospitality pages, catalogue PDF downloads and "Find a retailer near me" location search.
+- Products and pages outside the prototype (other product pages, cooler boxes, accessories, catalogue) link to snomaster.co.za.
+- Placeholder: newsletter sign-up (needs a form service ID, as on JAC).
 
 ## Editing content
 Each page's layout is in its `<template id="dc-tpl">` block, and its data (products, prices, retailers, specs) is in the `<script id="dc-logic">` block below it. `js/mini-dc.js` renders both; no build step.

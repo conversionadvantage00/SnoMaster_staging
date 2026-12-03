@@ -75,7 +75,7 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <a href="index.html" aria-label="SnoMaster home" style="display: flex"><img src="img/logo.png" alt="SnoMaster" style="height: 34px; width: auto; display: block"></a>
 <nav aria-label="Main" style="display: flex; gap: 32px; font-size: 16px; flex: 1 1 auto; flex-wrap: wrap">
 <a class="nav-link" href="camping-fridges.html" style="color: #12172B">Outdoor &amp; Adventure</a>
-<a class="nav-link" href="#lifestyle" style="color: #12172B">Lifestyle &amp; Hospitality</a>
+<a class="nav-link" href="lifestyle.html" style="color: #12172B">Lifestyle &amp; Hospitality</a>
 <a class="nav-link" href="#retailers" style="color: #12172B">Where to buy</a>
 <a class="nav-link" href="#support" style="color: #12172B">Support</a>
 </nav>
@@ -109,7 +109,7 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <img class="world-img" src="img/range-camping-fridges.webp" alt="SnoMaster stainless steel camping fridge beside a cheetah" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block">
 </a>
 <!-- Lifestyle world -->
-<a id="lifestyle" class="world card-link" href="#ranges" style="position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; min-height: 440px; background: #0D2C52; border-radius: 0 0 120px 0; overflow: hidden; border-top: 5px solid #C42032">
+<a id="lifestyle" class="world card-link" href="lifestyle.html" style="position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; min-height: 440px; background: #0D2C52; border-radius: 0 0 120px 0; overflow: hidden; border-top: 5px solid #C42032">
 <div style="padding: 36px 0 40px 36px; display: flex; flex-direction: column; gap: 14px; align-self: stretch; justify-content: space-between">
 <div style="display: flex; flex-direction: column; gap: 12px">
 <span style="font-size: 15px; font-weight: 500; color: #F2B8BF">For the home, the bar and the business</span>
@@ -314,7 +314,7 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <h2 style="margin: 0 0 4px; font-size: 18px; font-weight: 700; color: #FFFFFF">Shop</h2>
-<a href="camping-fridges.html" style="color: #D6DEEA">Camping fridges</a><a href="https://snomaster.co.za/product-category/beverage-coolers/" style="color: #D6DEEA" target="_blank" rel="noopener">Beverage coolers</a><a href="https://snomaster.co.za/product-category/beverage-coolers/" style="color: #D6DEEA" target="_blank" rel="noopener">Wine coolers</a><a href="https://snomaster.co.za/product-category/ice-makers/" style="color: #D6DEEA" target="_blank" rel="noopener">Ice makers</a><a href="https://snomaster.co.za/product-category/other/water-dispensers/" style="color: #D6DEEA" target="_blank" rel="noopener">Water dispensers</a><a href="https://snomaster.co.za/product-category/other/accessories/" style="color: #D6DEEA" target="_blank" rel="noopener">Accessories and covers</a>
+<a href="camping-fridges.html" style="color: #D6DEEA">Camping fridges</a><a href="lifestyle.html#beverage" style="color: #D6DEEA">Beverage coolers</a><a href="lifestyle.html#wine" style="color: #D6DEEA">Wine coolers</a><a href="lifestyle.html#ice" style="color: #D6DEEA">Ice makers</a><a href="lifestyle.html#water" style="color: #D6DEEA">Water dispensers</a><a href="https://snomaster.co.za/product-category/other/accessories/" style="color: #D6DEEA" target="_blank" rel="noopener">Accessories and covers</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <h2 style="margin: 0 0 4px; font-size: 18px; font-weight: 700; color: #FFFFFF">Help</h2>
@@ -359,11 +359,11 @@ class Component extends DCLogic {
       ],
       ranges: [
         { href: 'camping-fridges.html', target: '_self', img: 'img/range-camping-fridges.webp', name: 'Camping fridges', world: 'Outdoor & Adventure' },
-        { href: 'https://snomaster.co.za/product-category/beverage-coolers/', target: '_blank', img: 'img/range-beverage-coolers.webp', name: 'Beverage coolers', world: 'Lifestyle & Hospitality' },
-        { href: 'https://snomaster.co.za/product-category/beverage-coolers/', target: '_blank', img: 'img/range-wine-coolers.webp', name: 'Wine coolers', world: 'Lifestyle & Hospitality' },
-        { href: 'https://snomaster.co.za/product-category/ice-makers/counter-top-ice-makers/', target: '_blank', img: 'img/range-countertop-ice-makers.webp', name: 'Counter-top ice makers', world: 'Lifestyle & Hospitality' },
-        { href: 'https://snomaster.co.za/product-category/ice-makers/plumbed-in-ice-makers/', target: '_blank', img: 'img/range-plumbed-ice-makers.webp', name: 'Plumbed-in ice makers', world: 'Hospitality' },
-        { href: 'https://snomaster.co.za/product-category/other/water-dispensers/', target: '_blank', img: 'img/range-water-dispensers.webp', name: 'Water dispensers', world: 'Home & office' }
+        { href: 'lifestyle.html#beverage', target: '_self', img: 'img/range-beverage-coolers.webp', name: 'Beverage coolers', world: 'Lifestyle & Hospitality' },
+        { href: 'lifestyle.html#wine', target: '_self', img: 'img/range-wine-coolers.webp', name: 'Wine coolers', world: 'Lifestyle & Hospitality' },
+        { href: 'lifestyle.html#ice', target: '_self', img: 'img/range-countertop-ice-makers.webp', name: 'Counter-top ice makers', world: 'Lifestyle & Hospitality' },
+        { href: 'lifestyle.html#ice', target: '_self', img: 'img/range-plumbed-ice-makers.webp', name: 'Plumbed-in ice makers', world: 'Hospitality' },
+        { href: 'lifestyle.html#water', target: '_self', img: 'img/range-water-dispensers.webp', name: 'Water dispensers', world: 'Home & office' }
       ]
     };
   }
