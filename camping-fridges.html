@@ -55,9 +55,9 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <a class="nav-link" href="index.html#retailers" style="color: #12172B">Where to buy</a>
 <a class="nav-link" href="index.html#support" style="color: #12172B">Support</a>
 </nav>
-<form role="search" style="display: flex; align-items: center; flex: 0 1 360px; min-width: 240px" onsubmit="return false">
+<form role="search" action="https://snomaster.co.za/" method="get" target="_blank" style="display: flex; align-items: center; flex: 0 1 360px; min-width: 240px"><input type="hidden" name="post_type" value="product">
 <label for="q" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search products</label>
-<input id="q" type="search" placeholder="Search a product or model, e.g. SMEX-41S" style="flex: 1; min-width: 0; height: 46px; border: 1.5px solid #B2B2B2; border-right: 0; border-radius: 23px 0 0 23px; padding: 0 18px; font: inherit; font-size: 15px">
+<input id="q" type="search" name="s" placeholder="Search a product or model, e.g. SMEX-41S" style="flex: 1; min-width: 0; height: 46px; border: 1.5px solid #B2B2B2; border-right: 0; border-radius: 23px 0 0 23px; padding: 0 18px; font: inherit; font-size: 15px">
 <button type="submit" aria-label="Search" style="height: 46px; width: 52px; border: 0; border-radius: 0 23px 23px 0; background: #0D2C52; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
 </form>
 </div>
@@ -71,9 +71,9 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <h1 style="margin: 0; font-weight: 900; font-size: clamp(44px, 5.5vw, 76px); line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase; color: #0D2C52">Camping fridges</h1>
 <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #444547; max-width: 620px">Compressor fridge/freezers that run off your vehicle, a battery or the wall. Cool down to -20°C, from 12 to 75 litres.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px">
-<a href="#" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500">Cooler boxes</a>
-<a href="#" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500">Fridge covers</a>
-<a href="#" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500">Accessories</a>
+<a href="https://snomaster.co.za/product-category/cooler-boxes/" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500" target="_blank" rel="noopener">Cooler boxes</a>
+<a href="https://snomaster.co.za/?s=cover&amp;post_type=product" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500" target="_blank" rel="noopener">Fridge covers</a>
+<a href="https://snomaster.co.za/product-category/other/accessories/" class="card-link" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #FFFFFF; font-size: 15px; font-weight: 500" target="_blank" rel="noopener">Accessories</a>
 </div>
 </div>
 <img src="img/range-camping-fridges.webp" alt="" style="flex: 1 1 260px; max-width: 320px; height: 300px; object-fit: cover; object-position: center top; display: block; border-radius: 0 96px 0 0">
@@ -137,7 +137,7 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 32px 24px">
 <template data-for="{{ products }}" data-as="p">
 <article style="display: flex; flex-direction: column; gap: 8px">
-<a href="smex-41s.html" class="card-link" style="display: flex; flex-direction: column; gap: 8px">
+<a href="{{ p.href }}" target="{{ p.target }}" class="card-link" style="display: flex; flex-direction: column; gap: 8px">
 <div style="position: relative; background: #EEF2F7; border-radius: 0 0 56px 0; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; overflow: hidden">
 <img src="{{ p.img }}" alt="{{ p.alt }}" style="width: 80%; height: auto; display: block">
 <template data-if="{{ p.badge }}"><span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0D2C52; font-size: 13px; font-weight: 700; padding: 6px 10px; border-radius: 6px">{{ p.badge }}</span></template>
@@ -166,7 +166,30 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <strong style="font-size: 16px">{{ trayLabel }}</strong>
 <span style="font-size: 15px; color: #D6DEEA; flex: 1 1 200px">{{ trayNames }}</span>
 <button type="button" onClick="{{ clearCompare }}" style="height: 44px; padding: 0 16px; border: 0; background: none; color: #FFFFFF; font: inherit; text-decoration: underline; cursor: pointer">Clear</button>
-<a href="#compare" style="display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 24px; background: #FFFFFF; color: #0D2C52; font-weight: 700; text-decoration: none">Compare side by side</a>
+<button type="button" onClick="{{ openCompare }}" style="display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border: 0; border-radius: 24px; background: #FFFFFF; color: #0D2C52; font: inherit; font-weight: 700; cursor: pointer">{{ compareCta }}</button>
+</div>
+</div>
+</template>
+
+<!-- Compare panel -->
+<template data-if="{{ showCompare }}">
+<div style="position: fixed; inset: 0; z-index: 20; background: rgba(18,23,43,0.55); display: flex; align-items: center; justify-content: center; padding: 24px">
+<div role="dialog" aria-label="Compare camping fridges" style="background: #FFFFFF; border-radius: 0 0 64px 0; width: min(960px, 100%); max-height: 88vh; overflow: auto; padding: 28px 32px 36px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px">
+<h2 style="margin: 0; font-weight: 900; font-size: 32px; line-height: 0.95; text-transform: uppercase; color: #0D2C52">Compare</h2>
+<button type="button" onClick="{{ closeCompare }}" aria-label="Close compare" style="width: 48px; height: 48px; border: 0; border-radius: 24px; background: #EEF2F7; color: #0D2C52; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 15px; min-width: 520px">
+<thead><tr><td style="width: 140px"></td>
+<template data-for="{{ cmpCols }}" data-as="c"><th scope="col" style="text-align: left; vertical-align: top; padding: 0 12px 16px 0; font-weight: 700"><div style="background: #EEF2F7; border-radius: 0 0 32px 0; height: 140px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px"><img src="{{ c.img }}" alt="" style="max-width: 80%; max-height: 120px; display: block"></div><span style="display: block; font-size: 13px; color: #444547; font-weight: 400">{{ c.code }}</span>{{ c.name }}</th></template>
+</tr></thead>
+<tbody>
+<template data-for="{{ cmpRows }}" data-as="r"><tr style="border-top: 1px solid #D9DEE5"><th scope="row" style="text-align: left; font-weight: 500; color: #444547; padding: 12px 12px 12px 0">{{ r.label }}</th><template data-for="{{ r.vals }}" data-as="v"><td style="padding: 12px 12px 12px 0; font-weight: 500">{{ v }}</td></template></tr></template>
+<tr style="border-top: 1px solid #D9DEE5"><td></td><template data-for="{{ cmpCols }}" data-as="c"><td style="padding: 16px 12px 0 0"><a href="{{ c.href }}" target="{{ c.target }}" style="font-weight: 700">View product</a></td></template></tr>
+</tbody>
+</table>
+</div>
 </div>
 </div>
 </template>
@@ -174,16 +197,16 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 </template>
 <script type="text/plain" id="dc-logic">
 class Component extends DCLogic {
-  constructor(p){ super(p); this.state = { f: {}, sort: 'low', compare: ['SMEX-41S','SMLS-90'] }; }
+  constructor(p){ super(p); this.state = { f: {}, sort: 'low', compare: ['SMEX-41S','SMLS-90'], showCompare: false }; }
   data(){
     const B = (id) => '/_blob/' + id;
     return [
-      { code: 'SMEX-41S', name: '41L Stainless Steel Fridge/Freezer, AC/DC', img: 'img/smex-41s-front.webp', alt: 'Stainless steel 41L camping fridge', price: 9999, litres: 41, comp: 'single', power: 'acdc', body: 'steel', badge: 'New in 2026', tags: ['41L', 'Built-in AC/DC', '-20°C to 10°C'] },
-      { code: 'SMLS-30', name: '30L Fridge/Freezer, DC with 220V adapter', img: 'img/smls-30.webp', alt: 'Blue 30L camping fridge', price: 4499, litres: 30, comp: 'single', power: 'dc', body: 'plastic', badge: '', tags: ['30L', '12V/24V DC + 220V adapter', 'Blue'] },
-      { code: 'SMLS-50', name: '40L Fridge/Freezer, DC with 220V adapter', img: 'img/smls-50.webp', alt: 'Blue 40L camping fridge', price: 4999, litres: 40, comp: 'single', power: 'dc', body: 'plastic', badge: '', tags: ['40L', '12V/24V DC + 220V adapter', 'Blue'] },
-      { code: 'SMLS-90', name: '50L Fridge/Freezer, DC with 220V adapter', img: 'img/smls-90.webp', alt: 'Blue 50L camping fridge', price: 6299, litres: 50, comp: 'single', power: 'dc', body: 'plastic', badge: '', tags: ['50L', '12V/24V DC + 220V adapter', 'Blue'] },
-      { code: 'LS55H', name: '54L Fridge/Freezer, DC with 220V adapter', img: 'img/ls55h.webp', alt: 'Grey 54L camping fridge', price: 6999, litres: 54, comp: 'single', power: 'dc', body: 'plastic', badge: '', tags: ['54L', '12V/24V DC + 220V adapter', 'Grey'] },
-      { code: 'SMLS-60D', name: '60L Dual Compartment Fridge/Freezer', img: 'img/smls-60d.webp', alt: 'Blue 60L dual compartment camping fridge', price: 7699, litres: 60, comp: 'dual', power: 'dc', body: 'plastic', badge: 'Fridge + freezer', tags: ['60L', 'Dual compartment', 'Blue'] }
+      { href: 'smex-41s.html', target: '_self', code: 'SMEX-41S', name: '41L Stainless Steel Fridge/Freezer, AC/DC', img: 'img/smex-41s-front.webp', alt: 'Stainless steel 41L camping fridge', price: 9999, litres: 41, comp: 'single', power: 'acdc', body: 'steel', badge: 'New in 2026', tags: ['41L', 'Built-in AC/DC', '-20°C to 10°C'] },
+      { href: 'https://snomaster.co.za/product/smls-30-30l-plastic-mobile-fridge-freezer/', target: '_blank', code: 'SMLS-30', name: '30L Fridge/Freezer, DC with 220V adapter', img: 'img/smls-30.webp', alt: 'Blue 30L camping fridge', price: 4499, litres: 30, comp: 'single', power: 'dc', body: 'plastic', badge: '', tags: ['30L', '12V/24V DC + 220V adapter', 'Blue'] },
+      { href: 'https://snomaster.co.za/product/snomaster-40l-mobile-fridgefreezer-smls-50/', target: '_blank', code: 'SMLS-50', name: '40L Fridge/Freezer, DC with 220V adapter', img: 'img/smls-50.webp', alt: 'Blue 40L camping fridge', price: 4999, litres: 40, comp: 'single', power: 'dc', body: 'plastic', badge: '', tags: ['40L', '12V/24V DC + 220V adapter', 'Blue'] },
+      { href: 'https://snomaster.co.za/product/snomaster-50l-fridge-freezer-smls-90/', target: '_blank', code: 'SMLS-90', name: '50L Fridge/Freezer, DC with 220V adapter', img: 'img/smls-90.webp', alt: 'Blue 50L camping fridge', price: 6299, litres: 50, comp: 'single', power: 'dc', body: 'plastic', badge: '', tags: ['50L', '12V/24V DC + 220V adapter', 'Blue'] },
+      { href: 'https://snomaster.co.za/product/ls55h/', target: '_blank', code: 'LS55H', name: '54L Fridge/Freezer, DC with 220V adapter', img: 'img/ls55h.webp', alt: 'Grey 54L camping fridge', price: 6999, litres: 54, comp: 'single', power: 'dc', body: 'plastic', badge: '', tags: ['54L', '12V/24V DC + 220V adapter', 'Grey'] },
+      { href: 'https://snomaster.co.za/product/smls-60d/', target: '_blank', code: 'SMLS-60D', name: '60L Dual Compartment Fridge/Freezer', img: 'img/smls-60d.webp', alt: 'Blue 60L dual compartment camping fridge', price: 7699, litres: 60, comp: 'dual', power: 'dc', body: 'plastic', badge: 'Fridge + freezer', tags: ['60L', 'Dual compartment', 'Blue'] }
     ];
   }
   renderVals(){
@@ -223,7 +246,13 @@ class Component extends DCLogic {
       showTray: cmp.length > 0,
       trayLabel: cmp.length + ' of 3 selected',
       trayNames: cmp.join(', '),
-      clearCompare: () => this.setState({ compare: [] })
+      clearCompare: () => this.setState({ compare: [], showCompare: false }),
+      compareCta: cmp.length > 1 ? 'Compare side by side' : 'Pick one more to compare',
+      openCompare: () => { if (cmp.length > 1) this.setState({ showCompare: true }); },
+      closeCompare: () => this.setState({ showCompare: false }),
+      showCompare: this.state.showCompare && cmp.length > 1,
+      cmpCols: cmp.map(c => all.find(p => p.code === c)).filter(Boolean),
+      cmpRows: [['Price', p => 'R' + p.price.toLocaleString('en-US')], ['Capacity', p => p.litres + 'L'], ['Compartments', p => p.comp === 'dual' ? 'Fridge + freezer' : 'Single'], ['Power', p => p.power === 'acdc' ? 'Built-in AC/DC' : '12V/24V DC + 220V adapter'], ['Body', p => p.body === 'steel' ? 'Stainless steel' : 'Plastic']].map(([label, f]) => ({ label, vals: cmp.map(c => all.find(p => p.code === c)).filter(Boolean).map(f) }))
     };
   }
 }

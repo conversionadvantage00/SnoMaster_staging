@@ -57,9 +57,9 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <a class="nav-link" href="#buy" style="color: #12172B">Where to buy</a>
 <a class="nav-link" href="#help" style="color: #12172B">Support</a>
 </nav>
-<form role="search" style="display: flex; align-items: center; flex: 0 1 360px; min-width: 240px" onsubmit="return false">
+<form role="search" action="https://snomaster.co.za/" method="get" target="_blank" style="display: flex; align-items: center; flex: 0 1 360px; min-width: 240px"><input type="hidden" name="post_type" value="product">
 <label for="q" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search products</label>
-<input id="q" type="search" placeholder="Search a product or model, e.g. SMEX-41S" style="flex: 1; min-width: 0; height: 46px; border: 1.5px solid #B2B2B2; border-right: 0; border-radius: 23px 0 0 23px; padding: 0 18px; font: inherit; font-size: 15px">
+<input id="q" type="search" name="s" placeholder="Search a product or model, e.g. SMEX-41S" style="flex: 1; min-width: 0; height: 46px; border: 1.5px solid #B2B2B2; border-right: 0; border-radius: 23px 0 0 23px; padding: 0 18px; font: inherit; font-size: 15px">
 <button type="submit" aria-label="Search" style="height: 46px; width: 52px; border: 0; border-radius: 0 23px 23px 0; background: #0D2C52; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
 </form>
 </div>
@@ -79,7 +79,7 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <template data-for="{{ thumbs }}" data-as="t">
 <button type="button" onClick="{{ t.pick }}" aria-label="{{ t.alt }}" aria-pressed="{{ t.pressed }}" style="{{ t.style }}"><img src="{{ t.src }}" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></button>
 </template>
-<a href="#video" class="card-link" style="width: 88px; height: 88px; border-radius: 12px; background: #0D2C52; color: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 13px; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>Set-up video</a>
+<a href="https://snomaster.co.za/product/smex-41s/" class="card-link" style="width: 88px; height: 88px; border-radius: 12px; background: #0D2C52; color: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 13px; font-weight: 500" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>Set-up video</a>
 </div>
 </div>
 
@@ -109,8 +109,8 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 </div>
 
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #12172B">
-<li style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F55A8" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"></path></svg><a href="#help">SnoMaster warranty and nationwide service agents</a></li>
-<li style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F55A8" stroke-width="2" aria-hidden="true"><path d="M4 7h16v12H4zM8 7V5h8v2"></path></svg><span>Basket included. <a href="#">Add a padded cover</a></span></li>
+<li style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F55A8" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"></path></svg><a href="https://snomaster.co.za/warranty/" target="_blank" rel="noopener">SnoMaster warranty and nationwide service agents</a></li>
+<li style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F55A8" stroke-width="2" aria-hidden="true"><path d="M4 7h16v12H4zM8 7V5h8v2"></path></svg><span>Basket included. <a href="https://snomaster.co.za/?s=cover&amp;post_type=product" target="_blank" rel="noopener">Add a padded cover</a></span></li>
 <li style="display: flex; gap: 10px; align-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F55A8" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"></path></svg><span>Questions? <a href="https://wa.me/27113923147">WhatsApp our team</a></span></li>
 </ul>
 </div>
@@ -146,8 +146,8 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 <label for="loc" style="font-size: 15px; font-weight: 700">Suburb, town or postal code</label>
 <input id="loc" placeholder="e.g. Montague Gardens" style="height: 50px; border: 1.5px solid #B2B2B2; border-radius: 10px; padding: 0 14px; font: inherit">
 </div>
-<button type="button" style="height: 50px; padding: 0 24px; border: 0; border-radius: 25px; background: #0D2C52; color: #FFFFFF; font: inherit; font-weight: 700; cursor: pointer">Find stores</button>
-<button type="button" style="height: 50px; padding: 0 20px; border: 2px solid #0D2C52; border-radius: 25px; background: #FFFFFF; color: #0D2C52; font: inherit; font-weight: 700; cursor: pointer">Use my location</button>
+<a href="https://snomaster.co.za/retailers/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; height: 50px; padding: 0 24px; border-radius: 25px; background: #0D2C52; color: #FFFFFF; font-weight: 700; text-decoration: none">Find stores</a>
+<a href="https://snomaster.co.za/retailers/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; height: 50px; padding: 0 20px; border: 2px solid #0D2C52; border-radius: 25px; background: #FFFFFF; color: #0D2C52; font-weight: 700; text-decoration: none">See all retailers</a>
 <p style="flex: 1 1 100%; margin: 0; font-size: 15px; color: #444547">Or visit a SnoMaster showroom: Kempton Park, Johannesburg (011 392 5315) or Montague Gardens, Cape Town (021 100 5695).</p>
 </div>
 </template>
@@ -179,8 +179,8 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 </div>
 <p style="margin: 0; font-size: 14px; color: #444547; line-height: 1.5">Dimensions include handles and hinges. Leave 150mm clearance around the unit for airflow, and don’t tilt it more than 45°.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 20px; border-radius: 24px; border: 2px solid #0D2C52; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>User manual (PDF)</a>
-<a href="#" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 20px; border-radius: 24px; border: 2px solid #0D2C52; font-weight: 700; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Product fact sheet (PDF)</a>
+<a href="https://snomaster.co.za/wp-content/uploads/2025/04/SnoMaster-SMEX-RANGE-User-Manual_Revised_Web.pdf" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 20px; border-radius: 24px; border: 2px solid #0D2C52; font-weight: 700; text-decoration: none" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>User manual (PDF)</a>
+<a href="https://snomaster.co.za/wp-content/uploads/2025/04/SMEX-41S-SPREAD-FAB-SHEET.pdf" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 20px; border-radius: 24px; border: 2px solid #0D2C52; font-weight: 700; text-decoration: none" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Product fact sheet (PDF)</a>
 </div>
 </div>
 </section>
@@ -221,7 +221,7 @@ a{color:#0D2C52}a:hover{color:#1F55A8}
 
 <footer style="background: #12172B; color: #D6DEEA; padding: 32px 0; font-size: 14px">
 <div style="max-width: 1320px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px">
-<span>© 2026 SnoMaster</span><span style="display: flex; gap: 20px; flex-wrap: wrap"><a href="index.html#support" style="color: #D6DEEA">Support</a><a href="#" style="color: #D6DEEA">Warranty</a><a href="#" style="color: #D6DEEA">Privacy</a></span>
+<span>© 2026 SnoMaster</span><span style="display: flex; gap: 20px; flex-wrap: wrap"><a href="index.html#support" style="color: #D6DEEA">Support</a><a href="https://snomaster.co.za/warranty/" style="color: #D6DEEA" target="_blank" rel="noopener">Warranty</a><a href="https://snomaster.co.za/privacy-policy-2/" style="color: #D6DEEA" target="_blank" rel="noopener">Privacy</a></span>
 </div>
 </footer>
 </div>
